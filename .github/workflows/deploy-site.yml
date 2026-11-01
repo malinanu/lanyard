@@ -9,6 +9,8 @@ name: deploy-site
 #   SITE_SSH_KEY          private key (OpenSSH format) for that user
 #   SITE_SSH_KNOWN_HOSTS  the server's host key line(s): `ssh-keyscan -t ed25519 <host>` run from a trusted network
 #   SITE_SSH_PATH         /home/<site user>/htdocs/lanyard.3logiq.com
+#
+# To publish again without a change: Actions > deploy-site > Run workflow (branch main).
 on:
   push:
     # The default branch is currently claude/phone-media-remote-ddrl6t; drop it once the default is renamed to main.
