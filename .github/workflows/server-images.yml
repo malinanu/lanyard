@@ -2,6 +2,8 @@ name: server-images
 # Builds the Docker images for the Send files server (and the optional account service) whenever their code changes
 # on main, and pushes them to GitHub's registry as :latest, so the Portainer stack on the server can pull them
 # (docs/DEPLOYING-SERVER.md). Tagged releases also get a version tag from release.yml.
+# To rebuild without a change: Actions > server-images > Run workflow (branch main). The server only picks up a new
+# image after Portainer's "Pull and redeploy" (with Re-pull image on).
 on:
   push:
     branches: [main]
