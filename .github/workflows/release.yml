@@ -194,7 +194,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { pattern: "release-*", path: out, merge-multiple: true }
       - name: latest.json and SHA256SUMS (the website reads latest.json)
         run: python3 installer/make_latest.py out "${TAG#v}" "${{ github.repository }}" --tag "$TAG"
@@ -219,7 +219,7 @@ jobs:
       SITE_URL: https://lanyard.3logiq.com
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { pattern: "release-*", path: out, merge-multiple: true }
       - name: Version
         run: |
